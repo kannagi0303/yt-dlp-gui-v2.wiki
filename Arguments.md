@@ -39,7 +39,7 @@ Desktop app only. Custom window title embedded in a new executable. App self-upd
 | `-x` | `--export-edition` | Export embedded YAML |
 | `-r` | `--restore-edition` | Create a copy without the embedded edition |
 
-Save `edition.yaml` beside `yt-dlp-gui.exe` as UTF-8.
+Save [edition.yaml](https://raw.githubusercontent.com/wiki/kannagi0303/yt-dlp-gui-v2/examples/edition.yaml) beside `yt-dlp-gui.exe` as UTF-8.
 
 ```yaml
 edition:
@@ -53,6 +53,8 @@ Run from the executable folder. Use a new output file name for each command. Exi
 .\custom.exe -x exported.yaml
 .\custom.exe -r restored.exe
 ```
+
+`custom.exe` shows **My Downloads** in the title bar. For [custom translations](Localization), use `custom.lang`.
 
 Relative paths start in the executable folder. Run `-x` and `-r` on the custom executable.
 

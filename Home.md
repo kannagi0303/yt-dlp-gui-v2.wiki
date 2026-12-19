@@ -8,8 +8,8 @@
 | [Localization](Localization) | Custom Localization |
 | [Use Configuration](Use-Configuration) | Options, Quality, Tracks, Filenames |
 | [Video and Audio](Video-and-Audio) | Formats, Subtitles, Conversion, Clips, Chapters, Live |
-| [Music Player](Music-Player) | Playback, Mix, Lyrics, Playlists |
-| [Gallery](Gallery) | Timeline, Downloads, ZIP, XMP |
+| [Music Player](Music-Player) | Playback, Mix, Lyrics, M3U8 |
+| [Gallery](Gallery) | Timeline, Range, Album, ZIP, XMP |
 | [Files and Cache](Files-and-Cache) | Paths, Timestamps, Conflicts |
 | [MCP](MCP) | Use with AI Agents |
 | [Settings](Settings) | Tools, Playlists, Clipboard, Cookies |

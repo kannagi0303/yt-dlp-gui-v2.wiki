@@ -2,14 +2,19 @@
 
 ## Application
 
-- Desktop app → **About → Check updates**.
-- Browser extension → **Settings → About → Application update**. Check for updates, then select **Apply update**. Reopen settings when finished.
+**Desktop app** → Open **About** and select **Check updates**.
+
+<img src="./images/updates-app.png" width="221" alt="Check updates and Update all in the lower right of About">
+
+**Update all** includes installed tools managed by the app. Manually selected external copies stay unchanged.
+
+**Browser extension** → **Settings → About → Application update**. Check for updates, then select **Apply update**. Reopen settings when finished.
 
 [Custom Edition](Arguments#custom-edition) disables app self-update.
 
 ## Tools
 
-**Automatically update yt-dlp** covers both `yt-dlp` and `gallery-dl` (experimental).
+**Options → Behavior → Automatically update yt-dlp** covers both `yt-dlp` and `gallery-dl` (experimental).
 
 Only app-managed copies update automatically. External copies require manual updates.
 

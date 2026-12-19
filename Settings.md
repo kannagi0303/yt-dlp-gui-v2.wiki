@@ -16,6 +16,8 @@ Auto-detection order
 
 Keep `ffmpeg.exe` and `ffprobe.exe` together.
 
+<img src="./images/settings-tool.png" width="518" alt="About shows the active yt-dlp version and relative path under Core tools">
+
 For `no such option: --js-runtimes`, compare yt-dlp path and version in **About** with the copy used in your terminal.
 
 [Automatic Updates](Automatic-Updates) · [Files and Cache](Files-and-Cache) · [Custom options](Use-Configuration#custom-options)
@@ -34,16 +36,35 @@ Skips built-in URL matching. Lets yt-dlp and gallery-dl try unrecognized links.
 
 YouTube video links with `list=` can also point to a playlist.
 
+<img src="./images/settings-playlists.png" width="518" alt="Options showing playlist prompts and an optional item limit">
+
+- **Ask** — Choose each time.
 - **Single video** — Ignore playlist.
+- **Full playlist** — Include the whole list, subject to any limit.
 - **High-risk prompt** — Ask before loading large or changing lists such as YouTube Mix.
+- **Playlist count** — The maximum applies only when **Limit** is on.
 
 ### Clipboard
 
-Monitor icon → watch for new YouTube links. Existing clipboard text ignored.
+Use the clipboard button beside the URL to watch for new YouTube links. Existing clipboard text is ignored.
 
-In **Standard Mode**, **Run immediately** + **Download directly** can start downloads on copy.
+<img src="./images/settings-clipboard.png" width="518" alt="Clipboard monitoring button between the URL and Analyze">
+
+**Options → Behavior**
+
+<img src="./images/settings-behavior.png" width="405" alt="Options showing Download directly, Run immediately and automatic tool updates">
+
+| Standard Mode | When you copy a link |
+| --- | --- |
+| Run immediately off | Fill the URL field |
+| Run immediately on, Download directly off | Add to queue |
+| Both on | Start downloading |
 
 ## Cookies
+
+**Advanced → Network & Access**
+
+<img src="./images/settings-network.png" width="518" alt="Network and Access with proxy, impersonation and cookie sources">
 
 - **Auto select** — Match site against `./data/cookies/`. No match → continue without a cookie file.
 - **Custom cookies.txt** — Netscape format required. Missing or invalid file can stop the request.

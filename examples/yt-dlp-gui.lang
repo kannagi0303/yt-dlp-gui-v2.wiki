@@ -1,0 +1,4 @@
+main:
+  target_folder: "輸出資料夾"
+action:
+  download: "下載"

@@ -1,0 +1,3 @@
+[mcp_servers.yt-dlp-gui]
+command = 'D:\Tools\yt-dlp-gui\yt-dlp-gui.exe'
+args = ["--mcp"]

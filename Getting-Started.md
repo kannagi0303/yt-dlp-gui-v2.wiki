@@ -22,7 +22,11 @@ Same folder → shared settings, tools and cache.
 
 Save `yt-dlp-gui.exe` in a folder. Double-click to run.
 
-- **Origin Mode** — Analyze one link and choose formats.
+Open the title bar menu (⌄) to switch modes.
+
+<img src="./images/setup-menu.png" width="179" alt="Title bar menu with three modes, Advanced, Options, About and Log">
+
+- **Origin Mode** — Analyze one link and choose [video and audio formats](Video-and-Audio).
 - **Standard Mode** — Queue links for batch downloads.
 - **Audio Mode** — [Play music](Music-Player) or save audio.
 
@@ -36,6 +40,8 @@ Choose one.
 
 - `yt-dlp-host.exe` — Run from its permanent folder. Select **Register yt-dlp-host.exe** → **Enter**.
 - `yt-dlp-gui.exe` — Enable **Options → Browser extension → Native Messaging**.
+
+<img src="./images/setup-extension.png" width="518" alt="Native Messaging enabled for Chrome, Brave and Edge in the desktop app">
 
 ### Load extension
 

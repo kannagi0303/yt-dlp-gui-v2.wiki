@@ -2,7 +2,9 @@
 
 [Video](#video) · [Audio](#audio) · [Subtitles](#subtitles) · [Clips](#clips-and-chapters) · [Live streams](#live-streams)
 
-Small download button beside each format selector → save video, audio or subtitles separately.
+Use the small download button beside a format to save just that track. This also works for subtitles.
+
+<img src="./images/video-tracks.png" width="327" alt="Separate download buttons at the right of the Video and Audio rows">
 
 ## Video
 
@@ -12,23 +14,27 @@ Available tracks depend on the site. Compatible containers depend on the selecte
 - **WebM** — Save thumbnail separately.
 - Missing formats — Set **Options → Format list → Unknown-size formats** to **Off**. Some sites omit file sizes.
 
+<img src="./images/video-unknown-size.png" width="283" alt="Unknown-size formats set to Off">
+
 ### Convert after download
 
-Changing containers keeps the original codec.
+Changing the container alone keeps the original codecs.
 
-**Advanced → Post-processing → Convert after download → Settings**
+Open **Advanced → Post-processing → Convert after download → Settings**.
 
-Example — H.265 video with AAC audio in MP4.
+<img src="./images/video-processing.png" width="393" alt="Post-processing options and the Enable switch beside conversion Settings">
 
-| Video | Audio | Container |
-| --- | --- | --- |
-| HEVC | AAC | MP4 |
+Example — H.265 video with AAC audio in MP4. Turn on **Enable** before downloading.
+
+<img src="./images/video-conversion.png" width="518" alt="HEVC video, AAC audio, MP4 container and original subtitles selected">
 
 ## Audio
 
 **Audio Mode → Download** includes cover art and tags when available.
 
 ### Audio output
+
+<img src="./images/audio-output.png" width="321" alt="Audio Mode download dialog with Best and the choice to split by chapter">
 
 **Best** — Best available audio in its original format.
 
@@ -54,9 +60,17 @@ Choose **No translation** to keep the source language. YouTube may rate-limit au
 
 ## Clips and chapters
 
-Time range requires a known video duration. Start and end markers alone do not save a clip.
+No **Range** row? Turn on **Advanced → Download control → Always show range selection**.
 
-**Set start → Set end → Add range → Confirm**
+**Range → Time range** requires a known duration.
+
+1. Move the playhead and select **Set start**.
+2. Move it again and select **Set end**.
+3. Select **Add range** for each clip, then **Confirm**.
+
+<img src="./images/video-range.png" width="518" alt="A clip from 00:00:59.351 to 00:01:30.368 listed below the timeline">
+
+Only listed ranges are saved. **Range → Chapters** combines adjacent chapters into one file.
 
 Use **Precise cuts** for inaccurate start or end times. Requires re-encoding.
 
@@ -69,7 +83,7 @@ Use **Precise cuts** for inaccurate start or end times. Requires re-encoding.
 
 ### Separate audio tracks
 
-**Audio Mode → Save as → Split by chapter**
+**Audio Mode → Download → Save as → Split by chapter**
 
 No chapters → one full audio file.
 

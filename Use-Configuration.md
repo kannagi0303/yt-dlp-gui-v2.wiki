@@ -5,21 +5,18 @@
 ## Setup
 
 1. Create `configs` beside `yt-dlp-gui.exe`.
-2. Save this example as `./configs/1080p.txt` (UTF-8).
+2. Save [1080p.txt](https://raw.githubusercontent.com/wiki/kannagi0303/yt-dlp-gui-v2/examples/configs/1080p.txt) in `./configs/` (UTF-8).
 
    ```text
    # Prefer MP4 + M4A, landscape or portrait
    -f "(bestvideo[height<=1080][width>=1080]/bestvideo[width<=1080])[ext=mp4]+bestaudio[ext=m4a]/best[ext=mp4]/best"
    ```
 
-3. Run `yt-dlp-gui.exe`. Select **Advanced → Source → Config → 1080p**.
+3. Open **Advanced** from the title bar menu (⌄). Under **Source → Config**, select **1080p**.
 
-File name without extension → menu name. Keep separate files for quick switching.
+<img src="./images/config-menu.png" width="518" alt="Advanced menu showing 1080p selected in Config, with 720p, limited and music available">
 
-| File | Config |
-| --- | --- |
-| `./configs/1080p.txt` | **1080p** |
-| `./configs/music.conf` | **music** |
+One file per preset. Menu names omit extensions (`music.conf` → **music**).
 
 The example falls back to a combined MP4, then any combined format. Fallback may exceed 1080p.
 
@@ -27,7 +24,7 @@ The example falls back to a combined MP4, then any combined format. Fallback may
 
 One option per line. Omit `yt-dlp.exe` and the URL.
 
-`./configs/limited.txt` — Limit speed to 2 MiB/s. Retry up to 5 times. Use IPv4.
+[limited.txt](https://raw.githubusercontent.com/wiki/kannagi0303/yt-dlp-gui-v2/examples/configs/limited.txt) — Limit speed to 2 MiB/s. Retry up to 5 times. Use IPv4.
 
 ```text
 --limit-rate 2M
@@ -41,7 +38,7 @@ Only some [yt-dlp options](https://github.com/yt-dlp/yt-dlp#configuration) are s
 
 - **Selected file** — Missing file stops download.
 - **None** — Checks for `yt-dlp.conf` beside `yt-dlp.exe`. Falls back to app settings if absent.
-- **Controlled by config** — Config takes priority. For example, `--limit-rate` overrides **Rate limit**.
+- **Config overrides matching settings.** With **limited** selected, `--limit-rate 2M` applies even if **Rate limit** is blank.
 
 Unsupported in config files — `--exec`, `--impersonate`, `--recode-video`.
 
@@ -54,7 +51,7 @@ Select a config before analysis. Analyze again after switching.
 
 ### Prefer 720p
 
-`./configs/720p.txt`
+[720p.txt](https://raw.githubusercontent.com/wiki/kannagi0303/yt-dlp-gui-v2/examples/configs/720p.txt)
 
 ```text
 -S "res:720,fps"
@@ -64,7 +61,7 @@ Prefer the highest resolution up to 720p, then higher frame rate. If all formats
 
 ### Choose a default audio track
 
-`./configs/music.conf` — Lowest-quality Polish AAC track, if available.
+[music.conf](https://raw.githubusercontent.com/wiki/kannagi0303/yt-dlp-gui-v2/examples/configs/music.conf) — Lowest-quality Polish AAC track, if available.
 
 ```text
 -f "worstaudio[language^=pl][acodec^=mp4a]"

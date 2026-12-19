@@ -4,7 +4,9 @@
 
 Temporary storage during download and processing. Finished files move to the output folder.
 
-[Music Player](Music-Player) can reuse cached audio for replay. Use **Download** to keep a copy outside the cache.
+**Options → Cache**
+
+<img src="./images/files-cache.png" width="518" alt="Cache location, usage and cleanup controls">
 
 | Location | Path |
 | --- | --- |
@@ -13,7 +15,17 @@ Temporary storage during download and processing. Finished files move to the out
 
 `./` = executable folder. `<id>` = installation ID.
 
-Restart after changing location. Stop playback and downloads before clearing cache.
+Restart after changing location.
+
+### Cleanup
+
+Stop playback and downloads first. Close other running copies of the app or host.
+
+- **Clear expired** — Remove expired audio only.
+- **Clear audio** — Remove all cached audio.
+- **Clear all** — Clear app cache, including audio.
+
+[Music Player](Music-Player) can replay cached audio. Use **Download** to keep a copy outside the cache.
 
 ## Output folder
 
